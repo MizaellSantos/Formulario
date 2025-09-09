@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!---Coding By CodingLab | www.codinglabweb.com--->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <!--<title>Registration Form in HTML CSS</title>-->
+    <!---Custom CSS File--->
+    <link rel="stylesheet" href="/CSS/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <header>Formulário de Registro</header>
+      <form action="#" class="form">
+        <div class="input-box">
+          <label>Nome Completo</label>
+          <input type="text" placeholder="Seu nome Completo" required />
+        </div>
+        <div class="input-box">
+          <label>Endereço de Email</label>
+          <input type="text" placeholder="Coloque seu endereço" required />
+        </div>
+        <div class="column">
+          <div class="input-box">
+            <label>Numero de telefone</label>
+            <input type="number" placeholder="Seu numero de telefone" required />
+          </div>
+          <div class="input-box">
+            <label>Data de Aniversario</label>
+            <input type="date" placeholder="Coloque sua data de nascimento" required />
+          </div>
+        </div>
+        <div class="gender-box">
+          <h3>Gênero</h3>
+          <div class="gender-option">
+            <div class="gender">
+              <input type="radio" id="check-male" name="gender" checked />
+              <label for="check-male">Homem</label>
+            </div>
+            <div class="gender">
+              <input type="radio" id="check-female" name="gender" />
+              <label for="check-female">Feminino</label>
+            </div>
+            <div class="gender">
+              <input type="radio" id="check-other" name="gender" />
+              <label for="check-other">Prefiro nao dizer</label>
+            </div>
+          </div>
+        </div>
+        <div class="input-box address">
+          <label>Endereço</label>
+          <input type="text" placeholder="Coloque seu endreço" required />
+          <input type="text" placeholder="Se tiver outro endereço" required />
+          <div class="column">
+            <div class="select-box">
+              <select>
+                <option hidden>País de origem</option>
+                <option>America</option>
+                <option>Japão</option>
+                <option>India</option>
+                <option>outros</option>
+              </select>
+            </div>
+            <input type="text" placeholder="Coloque sua cidade" required />
+          </div>
+          <div class="column">
+            <input type="text" placeholder="Coloque o estado" required />
+            <input type="number" placeholder="Coloque o CEP" required />
+          </div>
+        </div>
+        <button>Enviar</button>
+      </form>
+    </section>
+  </body>
+</html>
